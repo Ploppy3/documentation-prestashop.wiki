@@ -1,1 +1,5 @@
-Welcome to the documentation-prestashop wiki!
+# Useful links
+
+## Prestashop module generator
+
+https://validator.prestashop.com/generator
