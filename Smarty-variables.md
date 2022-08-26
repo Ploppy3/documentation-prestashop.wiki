@@ -1,3 +1,4 @@
+```
 {$shop.name} => nom de la boutique
 {$shop.email} => email associé à la boutique
 {$shop.logo} => logo de la boutique (qui se trouve lui dans “Apparence” puis “Thème et logo”)
@@ -10,19 +11,25 @@
 {$shop..address.country} => le pays de votre boutique
 {$shop.phone} => téléphone de votre boutique
 {$shop.fax} => et enfin le fax de votre boutique
+```
 
+```
 {$currency.name} => le nom de la devise (euro, dollar, livre sterling…)
 {$currency.iso_code} => le code ISO de la monnaie (comme EUR pour l’euro)
 {$currency.sign} => le sigle de la devise affichée (donc € ou $)
 {$currency.iso_code_num} => le numéro du code ISO de cette devise (comme 978 pur l’euro)
+```
 
+```
 {$language.name} => le nom de la langue (français par exemple)
 {$language.iso_code} => code ISO de la langue en cours
 {$language.language_code} => code langue de la langue en cours (comme fr, en, de, it…)
 {$language.is_rtl} => la langue se lit-elle de droite à gauche (“rtl = right to left”)
 {$language.format_lite} et {$language.format_full} => Format de date simplifié et format de date complet
 {$language.id} => ID de la langue (en database)
+```
 
+```
 {$customer.lastname} => le nom de famille du client connecté
 {$customer.firstname} => le prénom du client connecté
 {$customer.email} => l’adresse email du client
@@ -38,7 +45,9 @@
 {$customer.is_logged} => le client est-il connecté ?
 {$customer.gender.name[$customer.gender.id]} => genre du client (M., Mme, etc)
 {$customer.addresses[id_address].city} => la ville enregistrée dans une adresse (il faut en conséquence bien connaître l’identifiant de l’adresse id_address
+```
 
+```
 {$customer.addresses[id_address].alias} => alias de l’adresse
 {$customer.addresses[id_address].firstname} => prénom de la personne liée à l’adresse
 {$customer.addresses[id_address].lastname} => nom de la personne liée à l’adresse
@@ -57,11 +66,15 @@
 {$customer.addresses[id_address].dni} => DNI de l’adresse
 {$customer.addresses[id_address].vat_number} => numéro de TVA intracommunautaire du client
 {$customer.addresses[id_address].formatted} => adresse formatée du client
+```
 
+```
 {$page.meta.title} => balise title de votre page (65 caractères maximum !)
 {$page.meta.description} => balise meta description de votre page (pas plus de 165 caractères, ne descendez pas en-dessous de 90 !)
 {$page.page_name} => nom de la page sur laquelle vous vous trouvez (comme index, product, category…)
+```
 
+```
 {$urls.base_url} => il s’agit de l’URL de la page d’accueil de votre Prestashop
 {$urls.current_url} => la page sur laquelle vous vous trouvez !
 {$urls.shop_domain_url} => le nom de domaine de la boutique
@@ -77,7 +90,9 @@
 {$urls.css_url} => l’URL des fichiers CSS de votre thème, donc /themes/votretheme/assets/css
 {$urls.js_url} => l’URL des fichiers javascript de votre thème, donc /themes/votretheme/assets/js
 {$urls.pic_url} => l’URL du répertoire /upload
+```
 
+```
 {$urls.pages.address} => l’URL de la page “Mon adresse” côté client
 {$urls.pages.addresses} => l’URL de la page “Mes adresses” côté client
 {$urls.pages.authentication} => l’URL de la page de connexion
@@ -111,3 +126,4 @@
 {$urls.pages.order_login} => URL de connexion depuis le tunnel de commande
 {$urls.theme_assets} => URL vers le répertoire /assets de votre thème (contenant donc les CSS, le JS, les IMG, etc)
 {$urls.actions.logout} => URL de déconnexion pour le client
+```
