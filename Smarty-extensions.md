@@ -1,0 +1,1 @@
+https://devdocs.prestashop.com/1.7/development/components/smarty-extensions/
